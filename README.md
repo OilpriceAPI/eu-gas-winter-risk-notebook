@@ -34,7 +34,7 @@ python3 fetch_opa_eow.py --save-csv
 - **SVG Chart Card:** `https://api.oilpriceapi.com/v1/demo/signals/opa-eow.svg`
 - **Markdown Brief:** `https://api.oilpriceapi.com/v1/demo/signals/brief.md`
 - **Web Page:** `https://www.oilpriceapi.com/signals/eu-gas-winter-risk`
-- **MCP Tool:** `opa_get_gas_storage_regime` (merged on `OilpriceAPI/mcp-server` `main`; pending next npm & hosted MCP release after `3.8.0`).
+- **MCP Tool:** `opa_get_gas_storage_regime` (live in npm [`oilpriceapi-mcp@3.9.0+`](https://www.npmjs.com/package/oilpriceapi-mcp), keyless stdio via `npx -y oilpriceapi-mcp`).
 
 ## Pre-Publish Release Gate
 
