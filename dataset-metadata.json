@@ -1,0 +1,7 @@
+{
+  "title": "EU & US End-of-Winter Gas Storage Regime Risk (OilPriceAPI OPA-EOW)",
+  "id": "oilpriceapi/eu-us-gas-winter-storage-risk-opa-eow",
+  "licenses": [{ "name": "CC-BY-4.0" }],
+  "keywords": ["natural gas", "energy", "gas storage", "ecmwf", "european union", "eia", "commodities"],
+  "description": "Weekly snapshots of OilPriceAPI OPA-EOW end-of-winter (March 31) EU and US Lower 48 gas storage P10/P50/P90 trajectory risk computed from GIE AGSI+, EIA Lower 48, 50-member ECMWF IFS, and 30-member NOAA GEFS weather ensembles. Live 6-hourly JSON available at https://www.oilpriceapi.com/signals/eu-gas-winter-risk."
+}
