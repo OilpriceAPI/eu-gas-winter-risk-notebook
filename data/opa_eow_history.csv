@@ -1,0 +1,3 @@
+collected_at,index_code,region,status,current_storage_pct,current_storage_volume,storage_capacity,projected_eow_p10,projected_eow_p50,projected_eow_p90,prob_below_critical_pct,prob_shift_pp,regime_shift_flag,end_of_winter_date
+2026-12-15T15:42:55Z,OPA-EOW-EU,eu,ok,57.46,650.7,1132.44,12.4,18.82,24.6,50.0,,False,2027-03-31
+2026-12-15T15:42:55Z,OPA-EOW-US,us,ok,81.38,3811.0,4683.0,36.9,43.32,49.1,0.0,,False,2027-03-31

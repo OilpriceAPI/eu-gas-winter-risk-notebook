@@ -3,5 +3,5 @@
   "id": "oilpriceapi/eu-us-gas-winter-storage-risk-opa-eow",
   "licenses": [{ "name": "CC-BY-4.0" }],
   "keywords": ["natural gas", "energy", "gas storage", "ecmwf", "gefs", "european union", "eia", "commodities"],
-  "description": "Weekly snapshots (CC-BY-4.0) of OilPriceAPI OPA-EOW March 31 EU-27 and US Lower 48 (4,683 Bcf EIA design capacity) gas storage P10/P50/P90 trajectories combining 15-day ECMWF IFS (00Z/12Z) & NOAA GEFS Seamless ensembles, 10 historical winter analogs, and EU LNG supply sensitivity scenarios. Code in this repo is MIT-licensed."
+  "description": "Weekly snapshots (CC-BY-4.0) of OilPriceAPI OPA-EOW March 31 EU-27 and US Lower 48 (4,683 Bcf EIA design capacity) gas storage P10/P50/P90 trajectories combining 15-day multi-model commercial NWP forecasts (ECMWF IFS 0.25°, ECMWF AIFS 0.25°, NOAA GFS Seamless), 10 historical winter analogs, and EU LNG supply sensitivity scenarios. Code in this repo is MIT-licensed."
 }

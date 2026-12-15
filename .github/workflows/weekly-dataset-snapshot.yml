@@ -1,7 +1,8 @@
-name: Weekly OPA-EOW Dataset Snapshot (Pre-Launch Manual Only)
+name: Weekly OPA-EOW Dataset Snapshot
 
 on:
-  # Scheduled Monday cron intentionally paused until pre_publish_gate.py passes live.
+  schedule:
+    - cron: '0 14 * * 1'
   workflow_dispatch:
 
 permissions:
